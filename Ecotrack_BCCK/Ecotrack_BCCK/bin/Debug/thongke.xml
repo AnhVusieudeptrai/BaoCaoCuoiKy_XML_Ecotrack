@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<DocumentElement>
+  <ThongKeList>
+    <MaNguoiDung>2</MaNguoiDung>
+    <HoTen>Huỳnh Viết Anh Vũ</HoTen>
+    <TongDiem>55</TongDiem>
+    <SoHoatDong>4</SoHoatDong>
+  </ThongKeList>
+  <ThongKeList>
+    <MaNguoiDung>3</MaNguoiDung>
+    <HoTen>Nguyễn Văn Quốc</HoTen>
+    <TongDiem>15</TongDiem>
+    <SoHoatDong>1</SoHoatDong>
+  </ThongKeList>
+</DocumentElement>

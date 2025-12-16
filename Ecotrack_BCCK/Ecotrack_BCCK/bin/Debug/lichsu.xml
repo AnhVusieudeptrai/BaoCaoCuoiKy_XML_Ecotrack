@@ -1,0 +1,33 @@
+<?xml version="1.0" standalone="yes"?>
+<DocumentElement>
+  <Table>
+    <Ten>Sử dụng túi vải đi chợ</Ten>
+    <Ngay>2025-12-11 20:44:52</Ngay>
+    <Diem>15</Diem>
+  </Table>
+  <Table>
+    <Ten>Tắt đèn khi không sử dụng</Ten>
+    <Ngay>2025-12-11 20:44:51</Ngay>
+    <Diem>10</Diem>
+  </Table>
+  <Table>
+    <Ten>Trồng cây xanh</Ten>
+    <Ngay>2025-12-10 17:21:07</Ngay>
+    <Diem>20</Diem>
+  </Table>
+  <Table>
+    <Ten>Tắt đèn khi không sử dụng</Ten>
+    <Ngay>2025-12-09 17:21:07</Ngay>
+    <Diem>10</Diem>
+  </Table>
+  <Table>
+    <Ten>Tắt đèn khi không sử dụng</Ten>
+    <Ngay>2025-12-14 17:15:26</Ngay>
+    <Diem>10</Diem>
+  </Table>
+  <Table>
+    <Ten>Sử dụng túi vải đi chợ</Ten>
+    <Ngay>2025-12-14 17:15:28</Ngay>
+    <Diem>15</Diem>
+  </Table>
+</DocumentElement>

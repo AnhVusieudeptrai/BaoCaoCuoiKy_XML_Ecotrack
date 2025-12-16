@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EcoTrackData>
+	<NguoiDung>
+		<MaNguoiDung>1</MaNguoiDung>
+		<TenDangNhap>admin</TenDangNhap>
+		<MatKhau>admin123</MatKhau>
+		<HoTen>Quản trị viên</HoTen>
+		<VaiTro>Quản trị viên</VaiTro>
+	</NguoiDung>
+
+	<NguoiDung>
+		<MaNguoiDung>2</MaNguoiDung>
+		<TenDangNhap>user1</TenDangNhap>
+		<MatKhau>user123</MatKhau>
+		<HoTen>Huỳnh Viết Anh Vũ</HoTen>
+		<VaiTro>Người dùng</VaiTro>
+	</NguoiDung>
+
+	<NguoiDung>
+		<MaNguoiDung>3</MaNguoiDung>
+		<TenDangNhap>user2</TenDangNhap>
+		<MatKhau>user123</MatKhau>
+		<HoTen>Nguyễn Văn Quốc</HoTen>
+		<VaiTro>Người dùng</VaiTro>
+	</NguoiDung>
+</EcoTrackData>

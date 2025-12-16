@@ -1,0 +1,15 @@
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\bin\Debug\Ecotrack_BCCK.exe.config
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\bin\Debug\Ecotrack_BCCK.exe
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\bin\Debug\Ecotrack_BCCK.pdb
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.csproj.AssemblyReference.cache
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.Login.resources
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.Admin_QLHD.resources
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.User_HD.resources
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.Properties.Resources.resources
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.UC_ItemHoatDong.resources
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.UC_LichSu.resources
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.csproj.GenerateResource.cache
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.csproj.CoreCompileInputs.cache
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.exe
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.pdb
+D:\HOC_KY_125_NAM_3\XML_LEQUAN\Ecotrack_BCCK\Ecotrack_BCCK\obj\Debug\Ecotrack_BCCK.exe.config

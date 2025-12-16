@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecotrack_BCCK", "Ecotrack_BCCK\Ecotrack_BCCK.csproj", "{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8238309-0ED2-4020-B0B2-3AB83344D8A7}
+	EndGlobalSection
+EndGlobal

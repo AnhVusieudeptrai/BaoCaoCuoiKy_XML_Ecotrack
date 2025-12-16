@@ -1,0 +1,432 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EcoTrack Dashboard - Báo cáo</title>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        :root {
+            --green1: #00a86b;
+            --green2: #4cd964;
+            --bg: #f4f7f5;
+            --card: #fff;
+            --muted: #777;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(135deg,var(--green1),var(--green2));
+            color: white;
+            padding: 18px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            header h1 {
+                margin: 0;
+                font-size: 20px;
+                letter-spacing: 1px;
+            }
+
+            header .right {
+                display: flex;
+                gap: 10px;
+                align-items: center;
+            }
+
+        .container {
+            width: 95%;
+            max-width: 1200px;
+            margin: 22px auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 6px 18px rgba(15,15,15,0.06);
+        }
+
+        .kpi {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+            .kpi .big {
+                font-size: 22px;
+                font-weight: 700
+            }
+
+            .kpi .label {
+                color: var(--muted);
+                font-size: 13px
+            }
+
+        .controls {
+            display: flex;
+            gap: 10px;
+            align-items: center
+        }
+
+        .btn {
+            background: var(--green1);
+            color: white;
+            border: none;
+            padding: 10px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+            .btn.secondary {
+                background: #fff;
+                color: var(--green1);
+                border: 1px solid rgba(0,0,0,0.06);
+            }
+
+        /* layout below */
+        .layout {
+            display: grid;
+            grid-template-columns: 1fr 380px;
+            gap: 18px;
+            margin-top: 18px;
+        }
+
+        .table-wrap {
+            overflow: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        thead th {
+            text-align: left;
+            padding: 12px;
+            background: linear-gradient(90deg,var(--green1),var(--green2));
+            color: #fff;
+            font-weight: 700;
+            border-top-left-radius: 8px;
+        }
+
+        tbody td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            vertical-align: middle;
+        }
+
+        tbody tr:nth-child(even) td {
+            background: #fbfbfb
+        }
+
+        .small-muted {
+            color: var(--muted);
+            font-size: 13px
+        }
+
+        /* responsive */
+        @media(max-width:1000px) {
+            .grid {
+                grid-template-columns: repeat(2,1fr)
+            }
+
+            .layout {
+                grid-template-columns: 1fr
+            }
+        }
+
+        @media(max-width:640px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌿 EcoTrack - Báo cáo hoạt động</h1>
+        <div class="right">
+            <div class="small-muted">Tự động load file lichsu.xml</div>
+            <button class="btn" onclick="refreshAll()">Refresh</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- KPI Row -->
+        <div class="grid">
+            <div class="card">
+                <div class="kpi">
+                    <div>
+                        <div class="label">Tổng hoạt động</div>
+                        <div class="big" id="kpiCount">0</div>
+                    </div>
+                    <div class="small-muted">📋</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="kpi">
+                    <div>
+                        <div class="label">Tổng điểm</div>
+                        <div class="big" id="kpiPoints">0</div>
+                    </div>
+                    <div class="small-muted">⭐</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                    <div>
+                        <div class="label">Hoạt động mới nhất</div>
+                        <div class="big" id="latestActivity">—</div>
+                        <div class="small-muted" id="latestTime"></div>
+                    </div>
+                    <div class="controls">
+                        <button class="btn" onclick="downloadXML()">Tải XML</button>
+                        <button class="btn secondary" onclick="loadAndRender()">Load XML</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Layout: left content + right charts -->
+        <div class="layout">
+            <div>
+                <div class="card">
+                    <h3>Danh sách lịch sử</h3>
+                    <div class="table-wrap">
+                        <table id="historyTable">
+                            <thead>
+                                <tr>
+                                    <th>Tên hoạt động</th>
+                                    <th>Ngày hoàn thành</th>
+                                    <th>Điểm</th>
+                                </tr>
+                            </thead>
+                            <tbody id="historyBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card" style="margin-top:18px;">
+                    <h3>Biểu đồ hoạt động theo ngày</h3>
+                    <canvas id="chartDaily" height="120"></canvas>
+                </div>
+            </div>
+
+            <div>
+                <div class="card">
+                    <h3>Phân bố danh mục</h3>
+                    <canvas id="chartCategory" height="200"></canvas>
+                </div>
+
+                <div class="card" style="margin-top:18px;">
+                    <h3>Điểm theo thời gian</h3>
+                    <canvas id="chartPoints" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div style="height:30px"></div>
+        <div class="card small-muted">Ghi chú: File <code>lichsu.xml</code> phải nằm cùng thư mục với file này.</div>
+    </div>
+
+    <script>
+        /* Utility: parse XML created by DataTable.WriteXml (Table -> Ten, Ngay, Diem) */
+        async function fetchXML() {
+            try {
+                const res = await fetch('lichsu.xml', { cache: "no-store" });
+                if (!res.ok) throw new Error("Không tìm thấy file lichsu.xml");
+                const text = await res.text();
+                const xml = new DOMParser().parseFromString(text, "text/xml");
+                return xml;
+            } catch (err) {
+                alert("Lỗi khi đọc lichsu.xml: " + err.message);
+                throw err;
+            }
+        }
+
+        /* Load, render table + KPIs + charts */
+        async function loadAndRender() {
+            const xml = await fetchXML();
+            const rows = Array.from(xml.getElementsByTagName('Table'));
+            const data = rows.map(r => ({
+                ten: getText(r, 'Ten'),
+                ngay: getText(r, 'Ngay'),
+                diem: parseFloat(getText(r, 'Diem') || 0)
+            }));
+
+            // Fill table
+            const tbody = document.getElementById('historyBody');
+            tbody.innerHTML = '';
+            for (let r of data) {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `<td>${escapeHtml(r.ten)}</td><td>${escapeHtml(r.ngay)}</td><td>${r.diem}</td>`;
+                tbody.appendChild(tr);
+            }
+
+            // KPIs
+            document.getElementById('kpiCount').innerText = data.length;
+            const totalPoints = data.reduce((s, x) => s + (x.diem || 0), 0);
+            document.getElementById('kpiPoints').innerText = totalPoints;
+            if (data.length > 0) {
+                document.getElementById('latestActivity').innerText = data[0].ten;
+                document.getElementById('latestTime').innerText = data[0].ngay;
+            } else {
+                document.getElementById('latestActivity').innerText = '—';
+                document.getElementById('latestTime').innerText = '';
+            }
+
+            // Charts
+            renderDailyChart(data);
+            renderCategoryChart(data);
+            renderPointsChart(data);
+        }
+
+        /* Helpers */
+        function getText(node, tag) {
+            const el = node.getElementsByTagName(tag)[0];
+            return el ? el.textContent : '';
+        }
+        function escapeHtml(s) { return s ? s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;') : ''; }
+
+        /* Download XML (tải file lichsu.xml) */
+        function downloadXML() {
+            const a = document.createElement('a');
+            a.href = 'lichsu.xml';
+            a.download = 'lichsu.xml';
+            a.click();
+        }
+
+        /* Called by header Refresh button */
+        function refreshAll() { loadAndRender().catch(() => { }); }
+
+        /* Chart: daily counts */
+        let chartDaily = null;
+        function renderDailyChart(data) {
+            // group by date (yyyy-mm-dd)
+            const map = {};
+            for (let r of data) {
+                const d = (r.ngay || '').split(' ')[0] || 'unknown';
+                map[d] = (map[d] || 0) + 1;
+            }
+            const labels = Object.keys(map).sort();
+            const values = labels.map(l => map[l]);
+
+            const ctx = document.getElementById('chartDaily').getContext('2d');
+            if (chartDaily) chartDaily.destroy();
+            chartDaily = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Số hoạt động',
+                        data: values,
+                        backgroundColor: 'rgba(0,168,107,0.8)'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { display: false } }
+                }
+            });
+        }
+
+        /* Chart: category distribution (we'll guess category from Ten by splitting if possible).
+           If you have category in XML you can adapt. For now we bucket by first word */
+        let chartCategory = null;
+        function renderCategoryChart(data) {
+            // try to parse category from Ten (if Ten contains "- category" or similar) else group by Ten first word
+            const map = {};
+            for (let r of data) {
+                let key = r.ten.split(' ')[0] || 'Khác';
+                map[key] = (map[key] || 0) + 1;
+            }
+            const labels = Object.keys(map);
+            const values = labels.map(l => map[l]);
+
+            const ctx = document.getElementById('chartCategory').getContext('2d');
+            if (chartCategory) chartCategory.destroy();
+            chartCategory = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: values, backgroundColor: [
+                            '#00a86b', '#4cd964', '#7ED957', '#A0E68D', '#CFFAD7'
+                        ]
+                    }]
+                },
+                options: { responsive: true, plugins: { legend: { position: 'right' } } }
+            });
+        }
+
+        /* Chart: cumulative points over time */
+        let chartPoints = null;
+        function renderPointsChart(data) {
+            // sort by ngay ascending
+            const parsed = data.map(d => {
+                return { date: new Date(d.ngay), diem: d.diem };
+            }).filter(x => !isNaN(x.date)).sort((a, b) => a.date - b.date);
+
+            const labels = parsed.map(p => p.date.toLocaleString());
+            const cumulative = [];
+            let s = 0;
+            for (let p of parsed) { s += p.diem; cumulative.push(s); }
+
+            const ctx = document.getElementById('chartPoints').getContext('2d');
+            if (chartPoints) chartPoints.destroy();
+            chartPoints = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        label: 'Điểm tích lũy',
+                        data: cumulative,
+                        fill: false,
+                        borderColor: '#00a86b',
+                        tension: 0.2,
+                        pointRadius: 3
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { display: false } },
+                    scales: { x: { display: labels.length > 0 }, y: { beginAtZero: true } }
+                }
+            });
+        }
+
+        /* Auto-load on open (if XML exists) */
+        window.addEventListener('load', () => {
+            loadAndRender().catch(() => {/* ignore */ });
+        });
+    </script>
+
+</body>
+</html>

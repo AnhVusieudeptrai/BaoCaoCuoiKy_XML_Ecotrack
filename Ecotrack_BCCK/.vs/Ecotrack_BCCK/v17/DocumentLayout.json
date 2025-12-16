@@ -1,0 +1,418 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\report.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\report.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|d:\\hoc_ky_125_nam_3\\xml_lequan\\ecotrack_bcck\\ecotrack_bcck\\taoxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\taoxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\report_admin.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\report_admin.xslt||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\report_admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\report_admin.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\report.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\report.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\thongke.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\thongke.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\lichsu.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\lichsu.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\localwebserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\localwebserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\ecotrack_bcck.exe.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\ecotrack_bcck.exe.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\ecotrack_bcck.exe||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\ecotrack_bcck.exe||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\obj\\debug\\.netframework,version=v4.7.2.assemblyattributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\obj\\debug\\.netframework,version=v4.7.2.assemblyattributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\bin\\debug\\nguoidung.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\bin\\debug\\nguoidung.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\uc_lichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\uc_lichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\uc_itemhoatdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\uc_itemhoatdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\uc_itemhoatdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\uc_itemhoatdong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\ecotrack_bcck\\uc_lichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A801D8C-67A7-4C8E-93F2-60D8F4EE5698}|Ecotrack_BCCK\\Ecotrack_BCCK.csproj|solutionrelative:ecotrack_bcck\\uc_lichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaoXML.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\TaoXML.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\TaoXML.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\TaoXML.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\TaoXML.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAkwOcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T10:52:52.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "thongke.xml",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\thongke.xml",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\thongke.xml",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\thongke.xml",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\thongke.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-11T12:28:47.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "report_admin.xslt",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report_admin.xslt",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\report_admin.xslt",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report_admin.xslt",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\report_admin.xslt",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwFYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-12-11T12:25:51.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "report.html",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report.html",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\report.html",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report.html",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\report.html",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAgwJcBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-11T12:25:05.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Program.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Program.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Program.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:34:40.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form1.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Form1.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form1.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\Form1.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAkwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:13:55.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form1.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Form1.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form1.cs [Design]",
+              "RelativeToolTip": "Ecotrack_BCCK\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:05:21.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "lichsu.xml",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\lichsu.xml",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\lichsu.xml",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\lichsu.xml",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\lichsu.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-11T06:55:58.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "report.xslt",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report.xslt",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\report.xslt",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report.xslt",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\report.xslt",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwC0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003586|",
+              "WhenOpened": "2025-12-11T12:20:23.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "report_admin.html",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report_admin.html",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\report_admin.html",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\report_admin.html",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\report_admin.html",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-11T11:57:49.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form3.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Form3.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form3.cs [Design]",
+              "RelativeToolTip": "Ecotrack_BCCK\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:15:26.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form2.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Form2.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form2.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\Form2.cs",
+              "ViewState": "AgIAAKEBAAAAAAAAAAAAAKMBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:43:07.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form2.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Form2.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form2.cs [Design]",
+              "RelativeToolTip": "Ecotrack_BCCK\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T03:23:34.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form3.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\Form3.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\Form3.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\Form3.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAswL0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:29:17.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LocalWebServer.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\LocalWebServer.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\LocalWebServer.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\LocalWebServer.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\LocalWebServer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwDgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:54:33.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Ecotrack_BCCK.exe.config",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe.config",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe.config",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe.config",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-11T07:10:30.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Ecotrack_BCCK.exe",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\Ecotrack_BCCK.exe",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000165|",
+              "WhenOpened": "2025-12-11T07:10:31.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": ".NETFramework,Version=v4.7.2.AssemblyAttributes.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\obj\\Debug\\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\obj\\Debug\\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\obj\\Debug\\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\obj\\Debug\\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T07:13:10.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NguoiDung.xml",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\NguoiDung.xml",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\bin\\Debug\\NguoiDung.xml",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\bin\\Debug\\NguoiDung.xml",
+              "RelativeToolTip": "Ecotrack_BCCK\\bin\\Debug\\NguoiDung.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-10T03:38:10.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UC_LichSu.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_LichSu.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\UC_LichSu.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_LichSu.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\UC_LichSu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:17:00.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UC_LichSu.cs [Design]",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_LichSu.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\UC_LichSu.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_LichSu.cs [Design]",
+              "RelativeToolTip": "Ecotrack_BCCK\\UC_LichSu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:14:18.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UC_ItemHoatDong.cs [Design]",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_ItemHoatDong.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\UC_ItemHoatDong.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_ItemHoatDong.cs [Design]",
+              "RelativeToolTip": "Ecotrack_BCCK\\UC_ItemHoatDong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:23:58.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UC_ItemHoatDong.cs",
+              "DocumentMoniker": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_ItemHoatDong.cs",
+              "RelativeDocumentMoniker": "Ecotrack_BCCK\\UC_ItemHoatDong.cs",
+              "ToolTip": "D:\\HOC_KY_125_NAM_3\\XML_LEQUAN\\Ecotrack_BCCK\\Ecotrack_BCCK\\UC_ItemHoatDong.cs",
+              "RelativeToolTip": "Ecotrack_BCCK\\UC_ItemHoatDong.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:26:58.437Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1144,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fd5e0cc-709a-4f8c-94c3-7f0f8dff5bb2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
